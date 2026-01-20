@@ -1,0 +1,20 @@
+#HDPE{
+    display: flex;
+    flex-direction: row;
+    height: 500px;
+    background-color: aliceblue;
+    gap: 100px;
+    justify-content: center;
+    align-items: center;
+}
+
+img{
+    display: flex;
+    width: 200px;
+    height: 250px;
+    border-radius: 5px;
+}   
+.body div{
+    display: flex;
+    justify-content: center;
+}
